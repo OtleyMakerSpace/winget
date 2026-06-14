@@ -44,6 +44,7 @@ winget list --id <app ID>
 - Allow it to install Winget-AutoUpdate
 - Check "Run at user logon"
 - Copy [excluded_apps.txt](lists/excluded_apps.txt) to `C:\Program Files\Winget-AutoUpdate`
+- Copy [mods](mods) folder to `C:\Program Files\Winget-AutoUpdate`
 - Click "Run WAU"
 - Check logs
 
@@ -55,6 +56,19 @@ Firefox needs special treatment.
 
 Can we host `lists` and `mods` directories on GitHub, for autoupdating?
 Doesn't look like it, but we can store in a network share, and clone our repo into that.
+
+Can we pin LightBurn to version 2?
+```
+winget pin add LightBurnSoftware.LightBurn --version 2.*
+```
+
+We should be able to use [Mods for WAU](https://github.com/Romanitho/Winget-AutoUpdate/blob/main/Sources/Winget-AutoUpdate/mods/README.md).
+
+Create a file `LightBurnSoftware.LightBurn-arguments.txt` containing:
+```
+--version 2.*
+```
+
 
 ## Known working app IDs
 
