@@ -11,9 +11,6 @@
 # has issues: https://github.com/microsoft/winget-pkgs/issues/288310
 FreeCAD.FreeCAD
 
-# don't want to risk updating to a version we don't have the license for
-LightBurnSoftware.LightBurn
-
 ########## Winget-AutoUpdate defaults ##########
 
 Brave.Brave*
