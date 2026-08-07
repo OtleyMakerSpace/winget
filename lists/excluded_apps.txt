@@ -10,8 +10,8 @@
 
 # do not update these:
 
-# has issues: https://github.com/microsoft/winget-pkgs/issues/288310
-FreeCAD.FreeCAD
+# has issues: https://github.com/microsoft/winget-pkgs/issues/330130
+Microsoft.WindowsAppRuntime.1.8
 
 ########## Winget-AutoUpdate defaults ##########
 
