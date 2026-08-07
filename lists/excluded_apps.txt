@@ -5,6 +5,8 @@
 #Google.Chrome*
 #Microsoft.Edge*
 #Mozilla.Firefox*
+#Brave.Brave*
+#Opera.Opera*
 
 # do not update these:
 
@@ -13,12 +15,10 @@ FreeCAD.FreeCAD
 
 ########## Winget-AutoUpdate defaults ##########
 
-Brave.Brave*
 Microsoft.Office
 Microsoft.OneDrive
 Microsoft.RemoteDesktopClient
 Microsoft.Teams*
-Opera.Opera*
 TeamViewer.TeamViewer*
 Romanitho.Winget-AutoUpdate
 KnifMelti.WAU-Settings-GUI
