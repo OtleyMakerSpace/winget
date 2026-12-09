@@ -4,8 +4,13 @@ Using `winget` (Windows Package Manager) to automate application updates.
 
 ## Links
 
+[Windows Package Manager Community Repository](https://github.com/microsoft/winget-pkgs)
+
+Contains the manifest files for the Windows Package Manager default source. This is where winget checks for updates.
+
 [winget.run](https://winget.run/)
 
+(out-of-date)<br>
 Microsoft website which lets you search for available packages.
 
 [Winget-AutoUpdate](https://github.com/Romanitho/Winget-AutoUpdate?tab=readme-ov-file#readme)
